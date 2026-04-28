@@ -1,0 +1,65 @@
+{
+  "children": [
+    {
+      "children": [],
+      "className": "ReplicatedStorage",
+      "filePaths": [
+        "D:\\RbxCode\\Game01\\src\\ReplicatedStorage"
+      ],
+      "name": "ReplicatedStorage"
+    },
+    {
+      "children": [],
+      "className": "ServerScriptService",
+      "filePaths": [
+        "D:\\RbxCode\\Game01\\src\\ServerScriptService"
+      ],
+      "name": "ServerScriptService"
+    },
+    {
+      "children": [],
+      "className": "ServerStorage",
+      "filePaths": [
+        "D:\\RbxCode\\Game01\\src\\ServerStorage"
+      ],
+      "name": "ServerStorage"
+    },
+    {
+      "children": [],
+      "className": "StarterGui",
+      "filePaths": [
+        "D:\\RbxCode\\Game01\\src\\StarterGui"
+      ],
+      "name": "StarterGui"
+    },
+    {
+      "children": [],
+      "className": "StarterPack",
+      "filePaths": [
+        "D:\\RbxCode\\Game01\\src\\StarterPack"
+      ],
+      "name": "StarterPack"
+    },
+    {
+      "children": [],
+      "className": "StarterPlayer",
+      "filePaths": [
+        "D:\\RbxCode\\Game01\\src\\StarterPlayer"
+      ],
+      "name": "StarterPlayer"
+    },
+    {
+      "children": [],
+      "className": "Workspace",
+      "filePaths": [
+        "D:\\RbxCode\\Game01\\src\\Workspace"
+      ],
+      "name": "Workspace"
+    }
+  ],
+  "className": "DataModel",
+  "filePaths": [
+    "D:\\RbxCode\\Game01\\src"
+  ],
+  "name": "game"
+}
